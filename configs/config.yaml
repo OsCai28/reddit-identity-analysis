@@ -1,0 +1,10 @@
+dataset:
+  input: data/raw/sample.zst
+processing:
+  sample_size: 5000
+filters:
+  min_words: 500
+  min_subreddits:3
+output:
+  csv: data/processed/users.csv
+  parquet: data/processed/user.parquet

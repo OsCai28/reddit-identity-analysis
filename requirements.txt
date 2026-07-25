@@ -1,0 +1,11 @@
+pandas
+polars
+numpy
+matplotlib
+pyarrow
+zstandard
+orjson
+tqdm
+pyyaml
+jupyter
+notebook
